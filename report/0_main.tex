@@ -1,0 +1,116 @@
+\documentclass[UTF8,12pt,openany,fontset=none]{ctexbook}
+
+\usepackage[margin=1.0in]{geometry}
+\usepackage{subfiles}
+\usepackage{mathrsfs,amsmath}
+\usepackage{amsfonts,amsthm,amssymb}
+\usepackage{esint}
+\usepackage{physics}
+\usepackage{float}
+\usepackage{floatflt}
+\usepackage[unicode=true,pdfborder={0 0 0},bookmarksdepth=-1]{hyperref}
+\usepackage{mathtools}
+\usepackage[perpage,symbol]{footmisc}
+\usepackage{listings}
+\usepackage[export]{adjustbox}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{titling}
+\usepackage{siunitx}
+\usepackage{braket}
+\usepackage{booktabs}
+\usepackage{enumerate}
+\usepackage[inline]{enumitem}
+\usepackage[most,many,breakable]{tcolorbox}
+\usepackage{cleveref}
+\tcbuselibrary{theorems,skins,hooks}
+\usepackage{pgfplots}
+\usepackage{tikz}
+\usepackage{tikz-3dplot}
+\usepackage{rotating}
+\usepackage[outline]{contour}
+\usepackage{gensymb}
+\usepackage{cancel}
+\usepackage{wrapfig}
+\usepackage{bbm}
+\usepackage{paracol}
+\usepackage{titlesec}
+\usepackage{pdfpages}
+\usepackage{appendix}
+\usepackage{ulem}
+
+\contourlength{2pt}
+\usetikzlibrary{quotes,arrows.meta,patterns,math,decorations.pathmorphing,bending}
+\usetikzlibrary{intersections,quantikz,shapes,calc}
+\usepackage{tikzlings}
+
+% Fonts used by the original 0_main.pdf. Compile with XeLaTeX.
+\setCJKmainfont[AutoFakeBold=3,AutoFakeSlant=.2]{DFKai-SB}
+\newfontfamily\myfont{Cambria}
+\newfontfamily\myfon{Times New Roman}
+\usepackage{xeCJK}
+\newCJKfontfamily\NM{Microsoft JhengHei}
+
+\titlespacing*{\chapter}{0pt}{-2\baselineskip}{1em}
+\setlength{\parindent}{0pt}
+
+% Calculator-key macros and mathematical shorthand from the original file.
+\newcommand\calcalc {\ \fbox{CALC}\ }
+\newcommand\calmode {\ \fbox{MODE}\ }
+\newcommand\calalpha{\ \fbox{ALPHA}\ }
+\newcommand\calshift{\ \fbox{SHIFT}\ }
+\newcommand\calac   {\ \fbox{AC}\ }
+\newcommand\caleq   {\ \fbox{=}\ }
+\newcommand\calone  {\ \fbox{1}\ }
+\newcommand\caltwo  {\ \fbox{2}\ }
+\newcommand\calthree{\ \fbox{3}\ }
+\newcommand\calfour {\ \fbox{4}\ }
+\newcommand\calfive {\ \fbox{5}\ }
+\newcommand\calint  {\ \fbox{$\int$}\ }
+\newcommand{\vuu}[1]{\hat{\bs{#1}}}
+\newcommand{\bs}[1]{\boldsymbol{#1}}
+\renewcommand{\Pr}[1]{\mathrm{Pr}\left[#1\right]}
+\newcommand{\Var}[1]{\mathrm{Var}\left[#1\right]}
+\newcommand{\Exp}[1]{\mathrm{E}\left[#1\right]}
+\newcommand{\cN}{\mathcal{N}}
+\newcommand{\cP}{\mathcal{P}}
+\newcommand{\bR}{\mathbb{R}}
+\newcommand{\defeq}{\vcentcolon=}
+\renewcommand{\d}{\,\mathrm{d}}
+
+\tcbset{
+  sharp corners,
+  colback=white,
+  before skip=0.2cm,
+  after skip=0.5cm
+}
+
+\DeclareCaptionLabelFormat{TW_Kai}{圖 {#2}}
+\captionsetup{labelformat=TW_Kai}
+\renewcommand{\contentsname}{目錄}
+
+\input{Misc/Tcolorbox Setups}
+
+\makeatletter
+\newcommand{\chapterauthor}[1]{%
+  {\centering\parindent0pt\vspace*{-25pt}%
+   \linespread{1.1}\large\scshape #1%
+   \par\nobreak\vspace*{35pt}}%
+  \@afterheading
+}
+\makeatother
+
+\begin{document}
+
+\setcounter{page}{0}
+\setcounter{tocdepth}{1}
+
+% Edit other_example.tex for each new handout.
+% \input{other_example.tex}
+
+\input{st_connectivity_network.tex}
+
+
+
+\end{document}

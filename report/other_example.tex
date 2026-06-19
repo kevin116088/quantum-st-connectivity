@@ -1,0 +1,55 @@
+% Edit this file only. Keep 0_main.tex and Misc/Tcolorbox Setups.tex unchanged
+% to reuse the same appearance as the original 0_main.pdf.
+
+\chapter*{講義標題}
+\chapterauthor{BO-YU LIEN}
+
+
+\section*{課程目標}
+
+在這裡輸入課程簡介或本章目標。
+
+\section{第一節標題}
+
+\subsection{第一個主題}
+
+在這裡輸入正文。行內公式可以寫成 $v=\frac{\d x}{\d t}$，獨立公式可以寫成
+\begin{equation}
+  F=ma.
+\end{equation}
+
+\fm{sample_formula}{公式方塊標題}{
+\begin{equation}
+  E=mc^2
+\end{equation}
+}
+
+\nt{sample_note}{提醒}{
+這是一個 Note 方塊，可用來放補充說明或常見錯誤。
+}
+
+\exmp{sample_example}{例題}{
+這是一個 Example 方塊。你可以在此放題目、計算過程與答案。
+}
+
+\subsection{圖片範例}
+
+% 將圖片放在此資料夾或子資料夾後，取消下列註解並修改檔名。
+% \begin{figure}[H]
+%   \centering
+%   \includegraphics[width=0.55\textwidth]{images/example.png}
+%   \caption{圖片說明}
+% \end{figure}
+
+\section{常用方塊指令}
+
+\begin{itemize}
+  \item \verb|\thm{label}{title}{content}|：Theorem
+  \item \verb|\fm{label}{title}{content}|：Formula
+  \item \verb|\pr{label}{title}{content}|：Problem
+  \item \verb|\qu{label}{title}{content}|：Question
+  \item \verb|\exmp{label}{title}{content}|：Example
+  \item \verb|\dfn{label}{title}{content}|：Definition
+  \item \verb|\nt{label}{title}{content}|：Note
+  \item \verb|\lem{label}{title}{content}|：Lemma
+\end{itemize}

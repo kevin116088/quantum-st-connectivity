@@ -1,0 +1,31 @@
+% Standalone LaTeX reproduction of "qic shien+boyu.pptx".
+%
+% Compile independently with:
+%   xelatex qic_presentation.tex
+%
+% This file does not input, modify, or share auxiliary files with 0_main.tex.
+% PowerPoint's vector PDF export is included page-for-page to preserve the
+% original 16:9 slide design as accurately as possible.
+
+\documentclass{article}
+
+\usepackage[
+  paperwidth=10in,
+  paperheight=5.625in,
+  margin=0in
+]{geometry}
+\usepackage{pdfpages}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+
+\includepdf[
+  pages=-,
+  fitpaper=true,
+  pagecommand={}
+]{assets/qic_shien_boyu_source.pdf}
+
+\end{document}
